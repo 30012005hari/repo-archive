@@ -1,0 +1,6 @@
+# GitHub Hub — Local Interactive Repo Command Center
+node_modules/
+dist/
+.env
+.env.*
+*.log

@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #1a1e1a;
+  --ink-muted: #525d51;
+  --paper: #dfdcd6;
+  --paper-bright: #ebe9e4;
+  --paper-dark: #c9c5bc;
+  --sage: #a4c29f;
+  --sage-dim: #788877;
+  --teal-deep: #112a2d;
+  --teal-mid: #1d4344;
+  --charcoal: #17191a;
+  --burgundy: #3c111c;
+  --burgundy-deep: #240910;
+  --orange: #f78522;
+  --orange-deep: #cf6407;
+  --red-stamp: #b42323;
+  --green-stamp: #175c3c;
+  --ease-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  background: var(--charcoal);
+}
+
+body {
+  margin: 0;
+  background: var(--charcoal);
+  color: #f4f3ef;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: "Anton", "Impact", "Arial Narrow", sans-serif;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.font-editorial {
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+}
+
+.font-mono-tech {
+  font-family: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Masked blur top header — strong dark backing so light paper cards never bleed behind nav text */
+.header-mask {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: linear-gradient(
+    to bottom,
+    rgba(9, 13, 14, 0.94) 0%,
+    rgba(9, 13, 14, 0.86) 62%,
+    rgba(9, 13, 14, 0.42) 86%,
+    transparent 100%
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Tactile crumpled-paper dossier surface (pure CSS, zero external images) */
+.paper-sheet {
+  position: relative;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse at 18% 12%, rgba(255, 255, 255, 0.45), transparent 52%),
+    radial-gradient(ellipse at 85% 88%, rgba(80, 72, 58, 0.14), transparent 58%),
+    linear-gradient(132deg, rgba(255, 255, 255, 0.18) 0%, rgba(0, 0, 0, 0.05) 48%, rgba(255, 255, 255, 0.14) 51%, rgba(0, 0, 0, 0.06) 100%);
+  box-shadow: 2px 10px 26px rgba(0, 0, 0, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.paper-sheet::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.13;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+.paper-plate {
+  position: relative;
+  color: var(--ink);
+  background: linear-gradient(155deg, #ebe8e1 0%, #dad6ce 56%, #cbc6bc 100%);
+  box-shadow: 2px 10px 24px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 320ms var(--ease-quint), box-shadow 320ms var(--ease-quint), filter 220ms ease;
+}
+
+.paper-plate:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.02) !important;
+  box-shadow: 4px 18px 34px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  z-index: 15;
+}
+
+/* Hand-cut orange CTA pill */
+.cta-cut {
+  background: linear-gradient(105deg, #fa7b0b 0%, #ed8514 55%, #f8790e 100%);
+  color: #fff;
+  clip-path: polygon(1% 6%, 98% 0%, 100% 90%, 96% 99%, 2% 96%, 0% 14%);
+  box-shadow: 0 8px 20px rgba(247, 133, 34, 0.34);
+  transition: transform 240ms var(--ease-quint), filter 180ms ease;
+}
+.cta-cut:hover {
+  transform: rotate(-2deg) scale(1.04);
+  filter: brightness(1.06);
+}
+.cta-cut:active {
+  transform: rotate(0deg) scale(0.98);
+}
+
+/* Distressed ink rubber stamp */
+.ink-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  border: 2px solid currentColor;
+  outline: 1px dashed currentColor;
+  outline-offset: 2px;
+  padding: 4px 10px;
+  opacity: 0.86;
+  transform: rotate(-7deg);
+  user-select: none;
+}
+
+/* Wood desk band texture */
+.wood-desk {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 2px,
+      transparent 2px,
+      transparent 110px
+    ),
+    radial-gradient(ellipse at 50% 0%, rgba(164, 58, 72, 0.28), transparent 62%),
+    linear-gradient(180deg, #2d0d16 0%, #441522 38%, #2a0c14 100%);
+}
+
+/* Torn-paper horizontal divider */
+.torn-edge-top {
+  clip-path: polygon(
+    0% 100%, 0% 24%, 4% 48%, 9% 16%, 14% 42%, 19% 18%, 25% 52%, 31% 14%,
+    37% 44%, 43% 19%, 49% 46%, 55% 12%, 61% 42%, 67% 20%, 73% 50%, 79% 16%,
+    85% 44%, 91% 14%, 96% 40%, 100% 22%, 100% 100%
+  );
+}
+
+/* Circular editorial arrow button */
+.circle-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: gap 220ms var(--ease-quint);
+}
+.circle-arrow:hover {
+  gap: 16px;
+}
+
+.circle-arrow-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #1a1e1a;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+  transition: transform 240ms var(--ease-quint);
+}
+.circle-arrow:hover .circle-arrow-dot {
+  transform: translateX(3px) scale(1.06);
+}
+
+/* Editorial nav underline animation */
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 4px;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--orange);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 240ms var(--ease-quint);
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #111314; }
+::-webkit-scrollbar-thumb { background: #3e463e; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--orange); }
+
+/* Kinetic marquee tape */
+@keyframes marqueeSlide {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeSlide 28s linear infinite;
+}
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Playful stamp wobble on card hover */
+.paper-plate:hover .ink-stamp {
+  transform: rotate(-3deg) scale(1.06);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Blur overlay strictly for modal / drawer / palette */
+.glass-backdrop {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}
