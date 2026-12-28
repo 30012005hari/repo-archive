@@ -20,11 +20,16 @@ export interface HubState {
   theme: 'dark' | 'light';
   vaultLocked: boolean;
   vaultPinHash: string;
+  vaultPinRemoved?: boolean;
   githubToken: string;
   lastSyncedAt: string | null;
 }
 
 const KEY = 'hari_github_hub_v1';
+
+// Precomputed SHA-256 hash of the default salted vault PIN (never stored in plaintext)
+export const DEFAULT_VAULT_PIN_HASH =
+  'd661f20fef157fa049f12bb75d13364741bb2814209f389db96526e9bba9a74c';
 
 export const DEFAULT_HUB_STATE: HubState = {
   customRepos: [],
@@ -36,8 +41,9 @@ export const DEFAULT_HUB_STATE: HubState = {
     'CAWT': { pinned: true, statusOverride: 'Active' },
   },
   theme: 'dark',
-  vaultLocked: false,
-  vaultPinHash: '',
+  vaultLocked: true,
+  vaultPinHash: DEFAULT_VAULT_PIN_HASH,
+  vaultPinRemoved: false,
   githubToken: '',
   lastSyncedAt: null,
 };
@@ -64,10 +70,14 @@ export function loadHubState(): HubState {
     const raw = localStorage.getItem(KEY);
     if (!raw) return DEFAULT_HUB_STATE;
     const parsed = JSON.parse(raw) as Partial<HubState>;
+    const needsDefaultPin = !parsed.vaultPinHash && !parsed.vaultPinRemoved;
     return {
       ...DEFAULT_HUB_STATE,
       ...parsed,
       meta: { ...DEFAULT_HUB_STATE.meta, ...(parsed.meta || {}) },
+      ...(needsDefaultPin
+        ? { vaultPinHash: DEFAULT_VAULT_PIN_HASH, vaultLocked: true }
+        : {}),
     };
   } catch {
     return DEFAULT_HUB_STATE;

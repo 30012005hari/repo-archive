@@ -1273,7 +1273,7 @@ export default function App() {
         storedHash={hub.vaultPinHash}
         onClose={() => setPinModal((p) => ({ ...p, open: false }))}
         onSetPin={(hash) => {
-          setHub((prev) => ({ ...prev, vaultPinHash: hash, vaultLocked: true }));
+          setHub((prev) => ({ ...prev, vaultPinHash: hash, vaultLocked: true, vaultPinRemoved: false }));
           toast('Vault PIN saved & locked');
         }}
         onUnlockSuccess={() => {
@@ -1281,7 +1281,7 @@ export default function App() {
           toast('Private vault unlocked');
         }}
         onRemovePin={() => {
-          setHub((prev) => ({ ...prev, vaultPinHash: '', vaultLocked: false }));
+          setHub((prev) => ({ ...prev, vaultPinHash: '', vaultLocked: false, vaultPinRemoved: true }));
           toast('Vault PIN removed');
         }}
       />
