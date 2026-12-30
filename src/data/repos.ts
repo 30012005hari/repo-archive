@@ -12,6 +12,100 @@ export interface RepoItem {
 
 export const INITIAL_REPOS: RepoItem[] = [
   {
+    "id": "OpenBeats",
+    "name": "OpenBeats",
+    "owner": "30012005hari",
+    "description": "OpenBeats v1.12.2 — Music player for Android Phone, TV & Wear OS with custom branding, Liquid Glass, Cloudflare Listen Together & automated GitHub release updates (GPL-3.0)",
+    "isPrivate": false,
+    "isFork": false,
+    "isArchived": false,
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "android-tv",
+      "cloudflare-workers",
+      "compose",
+      "kotlin",
+      "listen-together",
+      "music-player",
+      "openbeats",
+      "wear-os"
+    ],
+    "category": "Desktop & Mobile",
+    "status": "Shipped",
+    "defaultBranch": "main",
+    "url": "https://github.com/30012005hari/OpenBeats",
+    "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
+    "pushedAt": "2026-12-30T10:38:49Z",
+    "createdAt": "2026-12-30T08:49:38Z",
+    "release": {
+      "tagName": "v1.12.2",
+      "url": "https://github.com/30012005hari/OpenBeats/releases/tag/v1.12.2",
+      "publishedAt": "2026-12-30T10:38:50Z",
+      "assets": [
+        {
+          "name": "OpenBeats-v1.12.2_arm64-v8a.apk",
+          "size": 46335083,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.2/OpenBeats-v1.12.2_arm64-v8a.apk"
+        },
+        {
+          "name": "OpenBeats-v1.12.2.apk",
+          "size": 83666146,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.2/OpenBeats-v1.12.2.apk"
+        },
+        {
+          "name": "OpenBeats-v1.12.2_armeabi-v7a.apk",
+          "size": 40421169,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.2/OpenBeats-v1.12.2_armeabi-v7a.apk"
+        },
+        {
+          "name": "OpenBeats-v1.12.2_x86_64.apk",
+          "size": 48832366,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.2/OpenBeats-v1.12.2_x86_64.apk"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OpenBeats-PC",
+    "name": "OpenBeats-PC",
+    "owner": "30012005hari",
+    "description": "OpenBeats-PC v1.11.1 — Desktop music player for Windows, macOS & Linux with Cloudflare Listen Together (GPL-3.0)",
+    "isPrivate": false,
+    "isFork": false,
+    "isArchived": false,
+    "language": "TypeScript",
+    "topics": [
+      "desktop",
+      "electron",
+      "listen-together",
+      "music-player",
+      "openbeats",
+      "react",
+      "typescript",
+      "windows-exe"
+    ],
+    "category": "Desktop & Mobile",
+    "status": "Shipped",
+    "defaultBranch": "main",
+    "url": "https://github.com/30012005hari/OpenBeats-PC",
+    "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
+    "pushedAt": "2026-12-30T10:53:31Z",
+    "createdAt": "2026-12-30T09:22:28Z",
+    "release": {
+      "tagName": "v1.11.1",
+      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.11.1",
+      "publishedAt": "2026-12-30T10:53:31Z",
+      "assets": [
+        {
+          "name": "OpenBeats-1.11.1-win-x64.exe",
+          "size": 148115862,
+          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.11.1/OpenBeats-1.11.1-win-x64.exe"
+        }
+      ]
+    }
+  },
+  {
     "id": "opensound-sony",
     "name": "opensound-sony",
     "owner": "30012005hari",
