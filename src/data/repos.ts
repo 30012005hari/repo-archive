@@ -70,7 +70,7 @@ export const INITIAL_REPOS: RepoItem[] = [
     "id": "OpenBeats-PC",
     "name": "OpenBeats-PC",
     "owner": "30012005hari",
-    "description": "OpenBeats-PC v1.13.0 — Desktop music player for Windows, macOS & Linux with full Android APK Settings, Appearance, Liquid Glass, Onboarding & Cloudflare Listen Together (GPL-3.0)",
+    "description": "OpenBeats-PC v1.14.0 — Desktop music player for Windows, macOS & Linux with live Accent Palettes, frosted glass pills, full OpenBeats rebrand & Cloudflare Listen Together (GPL-3.0)",
     "isPrivate": false,
     "isFork": false,
     "isArchived": false,
@@ -90,17 +90,17 @@ export const INITIAL_REPOS: RepoItem[] = [
     "defaultBranch": "main",
     "url": "https://github.com/30012005hari/OpenBeats-PC",
     "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
-    "pushedAt": "2026-12-30T11:28:30Z",
+    "pushedAt": "2026-12-30T11:51:00Z",
     "createdAt": "2026-12-30T09:22:28Z",
     "release": {
-      "tagName": "v1.13.0",
-      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.13.0",
-      "publishedAt": "2026-12-30T11:28:45Z",
+      "tagName": "v1.14.0",
+      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.14.0",
+      "publishedAt": "2026-12-30T11:51:15Z",
       "assets": [
         {
-          "name": "OpenBeats-1.13.0-win-x64.exe",
-          "size": 148123857,
-          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.13.0/OpenBeats-1.13.0-win-x64.exe"
+          "name": "OpenBeats-1.14.0-win-x64.exe",
+          "size": 148125541,
+          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.14.0/OpenBeats-1.14.0-win-x64.exe"
         }
       ]
     }
