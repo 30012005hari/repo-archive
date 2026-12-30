@@ -70,7 +70,7 @@ export const INITIAL_REPOS: RepoItem[] = [
     "id": "OpenBeats-PC",
     "name": "OpenBeats-PC",
     "owner": "30012005hari",
-    "description": "OpenBeats-PC v1.11.1 — Desktop music player for Windows, macOS & Linux with Cloudflare Listen Together (GPL-3.0)",
+    "description": "OpenBeats-PC v1.12.0 — Desktop music player for Windows, macOS & Linux with full rebrand, 14 accent palettes, language/genre Home filtering & Cloudflare Listen Together (GPL-3.0)",
     "isPrivate": false,
     "isFork": false,
     "isArchived": false,
@@ -90,17 +90,17 @@ export const INITIAL_REPOS: RepoItem[] = [
     "defaultBranch": "main",
     "url": "https://github.com/30012005hari/OpenBeats-PC",
     "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
-    "pushedAt": "2026-12-30T10:53:31Z",
+    "pushedAt": "2026-12-30T11:08:00Z",
     "createdAt": "2026-12-30T09:22:28Z",
     "release": {
-      "tagName": "v1.11.1",
-      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.11.1",
-      "publishedAt": "2026-12-30T10:53:31Z",
+      "tagName": "v1.12.0",
+      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.12.0",
+      "publishedAt": "2026-12-30T11:08:30Z",
       "assets": [
         {
-          "name": "OpenBeats-1.11.1-win-x64.exe",
-          "size": 148115862,
-          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.11.1/OpenBeats-1.11.1-win-x64.exe"
+          "name": "OpenBeats-1.12.0-win-x64.exe",
+          "size": 148121383,
+          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.12.0/OpenBeats-1.12.0-win-x64.exe"
         }
       ]
     }
