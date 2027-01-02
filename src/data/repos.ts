@@ -15,7 +15,7 @@ export const INITIAL_REPOS: RepoItem[] = [
     "id": "OpenBeats",
     "name": "OpenBeats",
     "owner": "30012005hari",
-    "description": "OpenBeats v1.13.0 — Music player for Android Phone, TV & Wear OS with rebuilt native aesthetic widgets, synced lyrics card, volume pill, 30-min shuffle cooldown & Cloudflare Listen Together (GPL-3.0)",
+    "description": "OpenBeats v1.13.1 — Music player for Android Phone, TV & Wear OS with exact-sized dynamic aesthetic widgets, synced lyrics card, volume pill, 30-min shuffle cooldown & Cloudflare Listen Together (GPL-3.0)",
     "isPrivate": false,
     "isFork": false,
     "isArchived": false,
@@ -36,32 +36,32 @@ export const INITIAL_REPOS: RepoItem[] = [
     "defaultBranch": "main",
     "url": "https://github.com/30012005hari/OpenBeats",
     "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
-    "pushedAt": "2027-01-02T12:02:00Z",
+    "pushedAt": "2027-01-02T12:35:00Z",
     "createdAt": "2026-12-30T08:49:38Z",
     "release": {
-      "tagName": "v1.13.0",
-      "url": "https://github.com/30012005hari/OpenBeats/releases/tag/v1.13.0",
-      "publishedAt": "2027-01-02T12:03:00Z",
+      "tagName": "v1.13.1",
+      "url": "https://github.com/30012005hari/OpenBeats/releases/tag/v1.13.1",
+      "publishedAt": "2027-01-02T12:36:00Z",
       "assets": [
         {
-          "name": "OpenBeats-v1.13.0_arm64-v8a.apk",
-          "size": 46372000,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0_arm64-v8a.apk"
+          "name": "OpenBeats-v1.13.1_arm64-v8a.apk",
+          "size": 46372036,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.1/OpenBeats-v1.13.1_arm64-v8a.apk"
         },
         {
-          "name": "OpenBeats-v1.13.0.apk",
-          "size": 83703063,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0.apk"
+          "name": "OpenBeats-v1.13.1.apk",
+          "size": 83703099,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.1/OpenBeats-v1.13.1.apk"
         },
         {
-          "name": "OpenBeats-v1.13.0_armeabi-v7a.apk",
-          "size": 40458086,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0_armeabi-v7a.apk"
+          "name": "OpenBeats-v1.13.1_armeabi-v7a.apk",
+          "size": 40458122,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.1/OpenBeats-v1.13.1_armeabi-v7a.apk"
         },
         {
-          "name": "OpenBeats-v1.13.0_x86_64.apk",
-          "size": 48869283,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0_x86_64.apk"
+          "name": "OpenBeats-v1.13.1_x86_64.apk",
+          "size": 48869319,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.1/OpenBeats-v1.13.1_x86_64.apk"
         }
       ]
     }
