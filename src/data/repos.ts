@@ -15,7 +15,7 @@ export const INITIAL_REPOS: RepoItem[] = [
     "id": "OpenBeats",
     "name": "OpenBeats",
     "owner": "30012005hari",
-    "description": "OpenBeats v1.12.5 — Music player for Android Phone, TV & Wear OS with 4 new aesthetic home-screen widgets, New Year hat + love songs, smart artist-spread shuffle & Cloudflare Listen Together (GPL-3.0)",
+    "description": "OpenBeats v1.13.0 — Music player for Android Phone, TV & Wear OS with rebuilt native aesthetic widgets, synced lyrics card, volume pill, 30-min shuffle cooldown & Cloudflare Listen Together (GPL-3.0)",
     "isPrivate": false,
     "isFork": false,
     "isArchived": false,
@@ -36,32 +36,32 @@ export const INITIAL_REPOS: RepoItem[] = [
     "defaultBranch": "main",
     "url": "https://github.com/30012005hari/OpenBeats",
     "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
-    "pushedAt": "2027-01-02T11:29:00Z",
+    "pushedAt": "2027-01-02T12:02:00Z",
     "createdAt": "2026-12-30T08:49:38Z",
     "release": {
-      "tagName": "v1.12.5",
-      "url": "https://github.com/30012005hari/OpenBeats/releases/tag/v1.12.5",
-      "publishedAt": "2027-01-02T11:30:00Z",
+      "tagName": "v1.13.0",
+      "url": "https://github.com/30012005hari/OpenBeats/releases/tag/v1.13.0",
+      "publishedAt": "2027-01-02T12:03:00Z",
       "assets": [
         {
-          "name": "OpenBeats-v1.12.5_arm64-v8a.apk",
-          "size": 46361575,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.5/OpenBeats-v1.12.5_arm64-v8a.apk"
+          "name": "OpenBeats-v1.13.0_arm64-v8a.apk",
+          "size": 46372000,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0_arm64-v8a.apk"
         },
         {
-          "name": "OpenBeats-v1.12.5.apk",
-          "size": 83692638,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.5/OpenBeats-v1.12.5.apk"
+          "name": "OpenBeats-v1.13.0.apk",
+          "size": 83703063,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0.apk"
         },
         {
-          "name": "OpenBeats-v1.12.5_armeabi-v7a.apk",
-          "size": 40447661,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.5/OpenBeats-v1.12.5_armeabi-v7a.apk"
+          "name": "OpenBeats-v1.13.0_armeabi-v7a.apk",
+          "size": 40458086,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0_armeabi-v7a.apk"
         },
         {
-          "name": "OpenBeats-v1.12.5_x86_64.apk",
-          "size": 48858858,
-          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.12.5/OpenBeats-v1.12.5_x86_64.apk"
+          "name": "OpenBeats-v1.13.0_x86_64.apk",
+          "size": 48869283,
+          "url": "https://github.com/30012005hari/OpenBeats/releases/download/v1.13.0/OpenBeats-v1.13.0_x86_64.apk"
         }
       ]
     }
@@ -70,7 +70,7 @@ export const INITIAL_REPOS: RepoItem[] = [
     "id": "OpenBeats-PC",
     "name": "OpenBeats-PC",
     "owner": "30012005hari",
-    "description": "OpenBeats-PC v1.14.4 — Desktop music player for Windows, macOS & Linux with smart artist-spread shuffle, audio-only default, frosted-glass blur fix & full OpenBeats rebrand (GPL-3.0)",
+    "description": "OpenBeats-PC v1.15.0 — Desktop music player for Windows, macOS & Linux with live update speed/ETA readout, smart artist-spread shuffle, audio-only default & frosted-glass blur fix (GPL-3.0)",
     "isPrivate": false,
     "isFork": false,
     "isArchived": false,
@@ -90,17 +90,17 @@ export const INITIAL_REPOS: RepoItem[] = [
     "defaultBranch": "main",
     "url": "https://github.com/30012005hari/OpenBeats-PC",
     "homepageUrl": "https://openbeats-listen-together.openbeats.workers.dev",
-    "pushedAt": "2027-01-02T10:33:00Z",
+    "pushedAt": "2027-01-02T11:44:00Z",
     "createdAt": "2026-12-30T09:22:28Z",
     "release": {
-      "tagName": "v1.14.4",
-      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.14.4",
-      "publishedAt": "2027-01-02T10:34:00Z",
+      "tagName": "v1.15.0",
+      "url": "https://github.com/30012005hari/OpenBeats-PC/releases/tag/v1.15.0",
+      "publishedAt": "2027-01-02T11:44:12Z",
       "assets": [
         {
-          "name": "OpenBeats-1.14.4-win-x64.exe",
-          "size": 148125079,
-          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.14.4/OpenBeats-1.14.4-win-x64.exe"
+          "name": "OpenBeats-1.15.0-win-x64.exe",
+          "size": 148125286,
+          "url": "https://github.com/30012005hari/OpenBeats-PC/releases/download/v1.15.0/OpenBeats-1.15.0-win-x64.exe"
         }
       ]
     }
